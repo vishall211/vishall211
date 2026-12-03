@@ -19,7 +19,7 @@ While grounded in general software engineering fundamentals—clean code, data s
 
 ---
 
-### 💻 Featured Projects
+### Featured Projects
 
 A highlight of key public engineering projects:
 
@@ -46,7 +46,7 @@ A highlight of key public engineering projects:
 
 ---
 
-### 🛠️ Skills & Toolbox
+### Skills & Toolbox
 
 ```text
 Languages           :: Python, SQL, C++, Dart, Bash
@@ -58,7 +58,7 @@ Currently Exploring :: Database Internals, Pipeline Orchestration (Airflow conce
 
 ---
 
-### 📈 GitHub Overview
+### GitHub Overview
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=vishall211&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=58a6ff" alt="Vishal's GitHub Stats" height="150" />
@@ -73,7 +73,7 @@ Currently Exploring :: Database Internals, Pipeline Orchestration (Airflow conce
 
 ---
 
-### 📬 Get In Touch
+### Get In Touch
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/pet.svg?v=2" width="200" alt="Coding Companion" />
