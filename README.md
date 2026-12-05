@@ -1,16 +1,8 @@
 <div align="center">
   <a href="https://vishalx.vercel.app">
-    <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/header.svg?v=live-total-v21" width="100%" alt="Vishal Singh - Master Card" />
+    <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/header.svg?v=overview-counter-v22" width="100%" alt="Vishal Singh - Master Card" />
   </a>
 </div>
-
-<table align="center" width="100%">
-  <tr>
-    <td align="right" bgcolor="#0c1322">
-      <img src="https://komarev.com/ghpvc/?username=vishall211&base=404&label=TOTAL%20VIEWS&label_color=0c1322&color=0c1929&style=flat-square" alt="Cumulative profile views" />
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -68,15 +60,19 @@ Currently Exploring :: Database Internals, Pipeline Orchestration (Airflow conce
 
 ### GitHub Overview
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vishall211&base=404&label=TOTAL%20PROFILE%20VIEWS&label_color=0d1117&color=1f6feb&style=flat-square" alt="Cumulative profile views" />
+</p>
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishall211&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=58a6ff" alt="Vishal's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishall211&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff" alt="Top Languages" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api?username=vishall211&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=58a6ff" alt="Vishal's GitHub Stats" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vishall211&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff" alt="Top Languages" height="150" />
 </div>
 
 <div align="center">
   <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishall211&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" height="150" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishall211&theme=github-compact&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area=true&area_color=58a6ff&hide_border=true" alt="Activity Graph" height="150" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vishall211&theme=github-compact&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area=true&area_color=58a6ff&hide_border=true" alt="Activity Graph" height="150" />
 </div>
 
 ---
