@@ -61,7 +61,7 @@ Currently Exploring :: Database Internals, Pipeline Orchestration (Airflow conce
 ### GitHub Overview
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vishall211&base=404&label=TOTAL%20PROFILE%20VIEWS&label_color=0d1117&color=1f6feb&style=flat-square" alt="Cumulative profile views" />
+  <img src="https://komarev.com/ghpvc/?username=vishall211&base=404&label=PROFILE+VIEWS&label_color=21262d&color=1f6feb&style=for-the-badge" alt="Cumulative profile views" />
 </p>
 
 <div align="center">
