@@ -1,21 +1,25 @@
 <div align="center">
   <a href="https://vishalx.vercel.app">
-    <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/header.svg?v=aligned-baseline-v18" width="100%" alt="Vishal Singh - Master Card" />
+    <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/header.svg?v=live-counter-v19" width="100%" alt="Vishal Singh - Master Card" />
   </a>
 </div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vishall211&label=PROFILE%20VIEWS&color=38bdf8&style=flat" alt="Profile views" />
+</p>
 
 ---
 
 ### 🌿 About Me
 
-Hello! I'm a software developer based in Chandigarh, India, driven by curiosity about how software systems work under the hood and how data moves across modern architectures.
+Hello! I'm a software developer based in Chandigarh, India, interested in backend systems and data engineering. I build practical tools and work with real-world transit data.
 
-While grounded in general software engineering fundamentals—clean code, data structures, and backend services—I am actively steering my growth toward **data systems and data engineering**. I enjoy building practical tools, designing automated workflows, and turning raw records into well-structured datasets.
+My current project work focuses on bus arrival and stop dwell-time prediction from low-frequency GPS data. The data preparation work has reached full-scale feature generation; the resulting dataset contains 118,386 runs and is being prepared for model development.
 
-- **Current Focus:** Building automated data collection pipelines, backend APIs, and exploring real-world telemetry data.
-- **Continuous Learning:** Deepening knowledge in SQL optimization, database internals, data pipeline orchestration, and system design principles.
+- **Current Focus:** Transit data pipelines, dwell-time estimation, and arrival-time prediction.
+- **Continuous Learning:** SQL optimization, database internals, pipeline orchestration, and system design.
 - **Engineering Philosophy:** Prioritizing strong fundamentals over hype, writing clear and maintainable code, and learning in public.
-- **Aspiration:** Growing into data engineering and backend data-intensive systems while continuing to ship practical software.
+- **Direction:** Data engineering and backend systems for data-intensive applications.
 
 ---
 
@@ -27,16 +31,16 @@ A highlight of key public engineering projects:
   <tr>
     <td width="50%" valign="top">
       <h4>🚌 <a href="https://github.com/vishall211/DTUMOS">DTUMOS</a></h4>
-      <p><b>Urban Mobility Data &amp; Delay Analysis</b></p>
-      <p>Analyzes urban bus GPS telemetry streams to isolate passenger stop dwell times, identify traffic bottlenecks, and examine transit arrival patterns.</p>
+      <p><b>Bus Arrival &amp; Dwell-Time Prediction</b></p>
+      <p>Research project using low-frequency bus GPS data to estimate stop dwell times and improve arrival predictions with 5-minute route segments. The full-scale feature dataset now covers 118,386 runs.</p>
       <p>
-        <code>Python</code> &bull; <code>Pandas</code> &bull; <code>Spatial Analytics</code> &bull; <code>Scikit-Learn</code>
+        <code>Python</code> &bull; <code>Pandas</code> &bull; <code>Parquet</code> &bull; <code>Transit Data</code>
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>📡 <a href="https://github.com/vishall211/Delhi-Bus-Data-Automation">Delhi Bus Data Pipeline</a></h4>
       <p><b>Automated Transit Telemetry Ingestion</b></p>
-      <p>An automated data pipeline that regularly polls, ingests, cleans, and structures real-time GTFS transit feeds into query-ready historical datasets.</p>
+      <p>Scheduled collection and processing of Delhi bus GTFS-Realtime data, turning incoming vehicle positions into cleaned, structured historical datasets.</p>
       <p>
         <code>Python</code> &bull; <code>ETL Workflows</code> &bull; <code>GTFS-RT</code> &bull; <code>Data Pipelines</code>
       </p>
