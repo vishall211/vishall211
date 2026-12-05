@@ -1,8 +1,16 @@
 <div align="center">
   <a href="https://vishalx.vercel.app">
-    <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/header.svg?v=views-card-v20" width="100%" alt="Vishal Singh - Master Card" />
+    <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/header.svg?v=live-total-v21" width="100%" alt="Vishal Singh - Master Card" />
   </a>
 </div>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="right" bgcolor="#0c1322">
+      <img src="https://komarev.com/ghpvc/?username=vishall211&base=404&label=TOTAL%20VIEWS&label_color=0c1322&color=0c1929&style=flat-square" alt="Cumulative profile views" />
+    </td>
+  </tr>
+</table>
 
 ---
 
