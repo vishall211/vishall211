@@ -1,12 +1,8 @@
 <div align="center">
   <a href="https://vishalx.vercel.app">
-    <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/header.svg?v=live-counter-v19" width="100%" alt="Vishal Singh - Master Card" />
+    <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/header.svg?v=views-card-v20" width="100%" alt="Vishal Singh - Master Card" />
   </a>
 </div>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vishall211&label=PROFILE%20VIEWS&color=38bdf8&style=flat" alt="Profile views" />
-</p>
 
 ---
 
