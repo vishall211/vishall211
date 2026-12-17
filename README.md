@@ -89,7 +89,7 @@ Currently Exploring :: DSA, system design, data engineering
 
 <div align="center">
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishall211&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" height="150" />
+  <img src="https://streak-stats.demolab.com/?user=vishall211&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="Live GitHub contributions and streak" height="150" />
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vishall211&theme=github-compact&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area=true&area_color=58a6ff&hide_border=true" alt="Activity Graph" height="150" />
 </div>
 
