@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://vishalx.vercel.app">
-    <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/header.svg?v=overview-counter-v22" width="100%" alt="Vishal Singh - Master Card" />
+    <img src="https://raw.githubusercontent.com/vishall211/vishall211/main/assets/header.svg?v=current-profile-v23" width="100%" alt="Vishal Singh - Master Card" />
   </a>
 </div>
 
@@ -8,37 +8,55 @@
 
 ### 🌿 About Me
 
-Hello! I'm a software developer based in Chandigarh, India, interested in backend systems and data engineering. I build practical tools and work with real-world transit data.
+I'm a data-focused developer based in Chandigarh, India. I work across analytics, machine learning, backend systems, and mobile apps, turning raw data into practical tools.
 
-My current project work focuses on bus arrival and stop dwell-time prediction from low-frequency GPS data. The data preparation work has reached full-scale feature generation; the resulting dataset contains 118,386 runs and is being prepared for model development.
+My public work includes my 2026 Data Science Internship portfolio at Sabudh Foundation, a bus arrival prediction project, an automated transit data pipeline, and VibeStory, an AI-assisted storytelling app.
 
-- **Current Focus:** Transit data pipelines, dwell-time estimation, and arrival-time prediction.
-- **Continuous Learning:** SQL optimization, database internals, pipeline orchestration, and system design.
-- **Engineering Philosophy:** Prioritizing strong fundamentals over hype, writing clear and maintainable code, and learning in public.
-- **Direction:** Data engineering and backend systems for data-intensive applications.
+- **Current Focus:** Strengthening DSA and systems thinking while applying them to data-driven projects.
+- **Data Work:** Analytics, machine learning, NLP, SQL, and transit data pipelines.
+- **Product Work:** Backend APIs and Flutter apps with practical AI features.
+- **Engineering Style:** Fundamentals first; clear, maintainable software.
 
 ---
 
 ### Featured Projects
 
-A highlight of key public engineering projects:
+A selection of current public projects:
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>🚌 <a href="https://github.com/vishall211/DTUMOS">DTUMOS</a></h4>
       <p><b>Bus Arrival &amp; Dwell-Time Prediction</b></p>
-      <p>Research project using low-frequency bus GPS data to estimate stop dwell times and improve arrival predictions with 5-minute route segments. The full-scale feature dataset now covers 118,386 runs.</p>
+      <p>Uses low-frequency bus GPS data to estimate stop dwell times and improve arrival predictions with 5-minute route segments. The full-scale feature dataset contains 118,386 runs.</p>
       <p>
         <code>Python</code> &bull; <code>Pandas</code> &bull; <code>Parquet</code> &bull; <code>Transit Data</code>
       </p>
     </td>
     <td width="50%" valign="top">
+      <h4>🎓 <a href="https://github.com/vishall211/Sabudh-2026">Sabudh Foundation — Data Science Internship</a></h4>
+      <p><b>2026 Internship Portfolio</b></p>
+      <p>Coursework and applied projects across Python, DSA, machine learning, NLP, SQL, and deep learning, with five Dataiku practitioner certifications.</p>
+      <p>
+        <code>Python</code> &bull; <code>SQL</code> &bull; <code>ML</code> &bull; <code>NLP</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>📡 <a href="https://github.com/vishall211/Delhi-Bus-Data-Automation">Delhi Bus Data Pipeline</a></h4>
       <p><b>Automated Transit Telemetry Ingestion</b></p>
-      <p>Scheduled collection and processing of Delhi bus GTFS-Realtime data, turning incoming vehicle positions into cleaned, structured historical datasets.</p>
+      <p>Automates collection, processing, and daily compilation of Delhi GTFS-Realtime bus data.</p>
       <p>
-        <code>Python</code> &bull; <code>ETL Workflows</code> &bull; <code>GTFS-RT</code> &bull; <code>Data Pipelines</code>
+        <code>Python</code> &bull; <code>GTFS-RT</code> &bull; <code>ETL</code> &bull; <code>GitHub Actions</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📖 <a href="https://github.com/vishall211/Vibe-Storytelling">VibeStory</a></h4>
+      <p><b>Voice-to-Illustrated Storytelling App</b></p>
+      <p>Turns spoken or typed English, Hindi, and Punjabi stories into illustrated scenes with synced narration and interactive object labeling.</p>
+      <p>
+        <code>Flutter</code> &bull; <code>FastAPI</code> &bull; <code>Whisper</code> &bull; <code>YOLO</code>
       </p>
     </td>
   </tr>
@@ -50,10 +68,10 @@ A highlight of key public engineering projects:
 
 ```text
 Languages           :: Python, SQL, C++, Dart, Bash
-Data & Analytics    :: Pandas, NumPy, Relational Data Modeling, PostgreSQL, ETL Automation
-Backend & Systems   :: FastAPI, RESTful APIs, Git, Docker, Linux Environment
-Mobile & UI         :: Flutter, Dart, Responsive Interface Design
-Currently Exploring :: Database Internals, Pipeline Orchestration (Airflow concepts), System Design
+Data & ML           :: Pandas, NumPy, Scikit-Learn, NLP, Dataiku, ETL
+Backend & Data      :: FastAPI, REST APIs, PostgreSQL, MongoDB, Docker
+Mobile & Vision     :: Flutter, Whisper, Kokoro TTS, YOLO
+Currently Exploring :: DSA, system design, data engineering
 ```
 
 ---
